@@ -1,0 +1,26 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 255 255 255;
+  --text: 15 23 42;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  color: rgb(var(--text));
+  background: rgb(var(--bg));
+}
+.tiptap p { margin: 0.5rem 0; }
+.tiptap h1 { font-size: 1.5rem; font-weight: 700; margin: 1rem 0; }
+.tiptap table { border-collapse: collapse; width: 100%; }
+.tiptap th, .tiptap td { border: 1px solid #e5e7eb; padding: 0.5rem; }
+.tiptap th { background: #f3f4f6; font-weight: 600; }
+.selection-toolbar { position: absolute; z-index: 50; padding: 0.25rem; border-radius: 0.5rem; border: 1px solid #e5e7eb; background: white; box-shadow: 0 4px 14px rgba(0,0,0,0.08); }
+.preview-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.25); display: flex; align-items: center; justify-content: center; }
+.preview-modal { width: 800px; max-width: 95vw; background: white; border-radius: 0.75rem; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.25); }
